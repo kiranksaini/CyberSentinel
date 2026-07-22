@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Database
+phishshield.db
+
+# Dataset
+dataset/
+
+# Temporary files
+temp.csv
+
+# Large model files
+model/model.pkl
+model/phiusiil_model.pkl
+model/vectorizer.pkl

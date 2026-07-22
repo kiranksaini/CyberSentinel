@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+		<title>CyberSentinel</title>
+
+		<link
+			rel="stylesheet"
+			href="{{ url_for('static', filename='style.css') }}"
+		/>
+	</head>
+	<script>
+		document.querySelector("form").onsubmit = function () {
+			document.getElementById("scanBtn").innerHTML = "⏳ Scanning...";
+		};
+	</script>
+	<body class="home-page">
+		<video autoplay muted loop playsinline id="bg-video">
+			<source
+				src="{{ url_for('static', filename='videos/bcgvd.mp4') }}"
+				type="video/mp4"
+			/>
+			Your browser does not support the video tag.
+		</video>
+		<nav>
+			<div class="logo">🛡️ CyberSentinel</div>
+
+			<ul>
+				<li><a href="/">Home</a></li>
+				<li><a href="#scan">Scan URL</a></li>
+				<li><a href="#about">About</a></li>
+				<li><a href="#contact">Contact</a></li>
+			</ul>
+		</nav>
+
+		<section class="hero">
+			<h1>🛡️ CyberSentinel</h1>
+
+			<p>
+				An Intelligent Phishing Website Detection System using Machine Learning
+			</p>
+			<a href="/login">
+				<button>Admin Login</button>
+			</a>
+		</section>
+
+		<section id="scan">
+			<div class="card">
+				<h1>Scan Website</h1>
+
+				<form action="/predict" method="POST">
+					{% if error %}
+					<p style="color: #ff4d4d; font-weight: bold; margin-bottom: 15px">
+						{{ error }}
+					</p>
+					{% endif %}
+					<input
+						type="text"
+						name="url"
+						placeholder="https://example.com"
+						required
+					/>
+
+					<button id="scanBtn" type="submit">🔍 Scan URL</button>
+					<br /><br />
+
+					<a href="/about">
+						<button type="button">ℹ️ About CyberSentinel</button>
+					</a>
+				</form>
+			</div>
+		</section>
+
+		<section id="about">
+			<h2>About PhishShield</h2>
+
+			<p>
+				PhishShield detects malicious URLs using Machine Learning and helps
+				users avoid cyber attacks.
+			</p>
+		</section>
+
+		<footer id="contact">
+			<p>Developed By MCA Student KIRANJIT KAUR</p>
+		</footer>
+		<script>
+			const form = document.querySelector("form");
+			const button = document.getElementById("scanBtn");
+
+			form.addEventListener("submit", function () {
+				button.disabled = true;
+
+				button.innerHTML = "⏳ Scanning...";
+			});
+		</script>
+	</body>
+</html>

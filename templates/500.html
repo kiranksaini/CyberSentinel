@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+		<title>500 | CyberSentinel</title>
+
+		<link
+			rel="stylesheet"
+			href="{{ url_for('static', filename='style.css') }}"
+		/>
+	</head>
+
+	<body class="result-page">
+		<div class="container">
+			<div class="card" style="max-width: 700px; text-align: center">
+				<h1 style="font-size: 90px; color: #ff4d4d">500</h1>
+
+				<h2>🚨 Internal Server Error</h2>
+
+				<br />
+
+				<p style="font-size: 18px; line-height: 1.8">
+					Something went wrong while processing your request.
+					<br /><br />
+					Our CyberSentinel system has detected an unexpected server error.
+				</p>
+
+				<br />
+
+				<h3 style="color: #00ff99">Please try again in a few moments.</h3>
+
+				<br /><br />
+
+				<a href="/">
+					<button>🏠 Return Home</button>
+				</a>
+
+				&nbsp;
+
+				<button onclick="location.reload()">🔄 Try Again</button>
+			</div>
+		</div>
+	</body>
+</html>

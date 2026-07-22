@@ -1,0 +1,51 @@
+<!doctype html>
+
+<html>
+	<head>
+		<title>Result</title>
+
+		<link
+			rel="stylesheet"
+			href="{{ url_for('static',filename='style.css') }}"
+		/>
+	</head>
+
+	<body class="result-page">
+		<div class="container">
+			<div class="card">
+				<h1>🛡️ CyberSentinel</h1>
+				<h3>Scan Result</h3>
+
+				<br />
+
+				<p>
+					<b>URL</b>
+				</p>
+
+				<p>{{url}}</p>
+
+				<br />
+
+				<h2>{{prediction}}</h2>
+
+				<br />
+				<h3>Confidence</h3>
+
+				<h1>{{ confidence }}%</h1>
+
+				<div class="meter">
+					<script>
+						document.getElementById("meter").style.width = "{{ confidence }}%";
+					</script>
+				</div>
+
+				<br />
+
+				<a href="/">Scan Another URL</a>
+				<br /><br />
+
+				<a href="/history">📜 View Scan History</a>
+			</div>
+		</div>
+	</body>
+</html>
