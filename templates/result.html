@@ -34,9 +34,10 @@
 				<h1>{{ confidence }}%</h1>
 
 				<div class="meter">
-					<script>
-						document.getElementById("meter").style.width = "{{ confidence }}%";
-					</script>
+					<div
+						class="fill {{ 'danger' if 'Phishing' in prediction else 'safe' }}"
+						style="width: {{ confidence }}%;"
+					></div>
 				</div>
 
 				<br />
