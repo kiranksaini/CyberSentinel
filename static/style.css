@@ -90,14 +90,15 @@ nav ul li a {
 }
 
 .hero h1 {
-	font-size: 50px;
+	font-size: 100px;
 	color: white;
 	margin-bottom: 20px;
 }
 
 .hero p {
-	font-size: 20px;
+	font-size: 50px;
 	color: white;
+	margin-bottom: 40px;
 }
 
 #scan {
@@ -109,12 +110,12 @@ nav ul li a {
 }
 
 .card {
-	width: 500px;
+	width: 600px;
 	max-width: 100%;
 
 	padding: 55px 50px;
 
-	border-radius: 25px;
+	border-radius: 50px;
 
 	background: rgba(8, 15, 30, 0.16);
 
@@ -135,7 +136,7 @@ nav ul li a {
 }
 
 .card h1 {
-	font-size: 52px;
+	font-size: 58px;
 
 	font-weight: 700;
 
@@ -185,11 +186,11 @@ button {
 
 	border: none;
 
-	border-radius: 12px;
+	border-radius: 15px;
 
-	padding: 16px 35px;
+	padding: 18px 38px;
 
-	font-size: 17px;
+	font-size: 20px;
 
 	font-weight: 600;
 
@@ -223,8 +224,8 @@ input::placeholder {
 
 footer {
 	background: #6a85a6;
-
-	padding: 20px;
+	font-size: 20px;
+	padding: 50px;
 
 	text-align: center;
 

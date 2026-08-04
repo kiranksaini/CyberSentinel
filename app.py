@@ -207,6 +207,7 @@ def export():
         }
     )
 
+
 # =========================
 # LOGIN
 # =========================
@@ -215,20 +216,18 @@ def login():
 
     if request.method == "POST":
 
-        username = request.form["username"]
-        password = request.form["password"]
+        username = request.form.get("username", "").strip()
+        password = request.form.get("password", "").strip()
 
-        if username == "Kiran" and password == "Kiran@123":
-
+        if username != "" and password != "":
             session["admin"] = True
+            session["username"] = username
             return redirect(url_for("dashboard"))
 
-        else:
-
-            return render_template(
-                "login.html",
-                error="Invalid Username or Password"
-            )
+        return render_template(
+            "login.html",
+            error="Please enter both username and password."
+        )
 
     return render_template("login.html")
 
