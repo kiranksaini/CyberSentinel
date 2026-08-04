@@ -110,9 +110,9 @@ http://127.0.0.1:5000
 
 **KIRANJIT KAUR**
 
-Master of Computer Applications (MCA)
+Bachelor's of Computer Applications (BCA)
 
-Rayat Bahra Professional University
+Government college Hoahiarpur
 
 ## Dataset
 
